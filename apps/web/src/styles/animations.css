@@ -1,0 +1,58 @@
+@keyframes tmFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tmPulseSoft {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.tm-enter {
+  animation: tmFadeUp var(--dur-page) cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tm-card-interactive {
+  transition:
+    transform var(--dur-card) ease-out,
+    border-color var(--dur-card) ease-out,
+    box-shadow var(--dur-card) ease-out;
+}
+
+.tm-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(121, 87, 255, 0.42);
+  box-shadow: 0 12px 32px -12px rgba(8, 10, 16, 0.75);
+}
+
+.tm-btn-interactive {
+  transition:
+    transform var(--dur-btn) ease-out,
+    filter var(--dur-btn) ease-out,
+    box-shadow var(--dur-btn) ease-out;
+}
+
+.tm-btn-interactive:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tm-enter,
+  .tm-card-interactive,
+  .tm-btn-interactive {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}

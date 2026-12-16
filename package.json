@@ -1,0 +1,14 @@
+{
+  "name": "test-me-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:api": "apps\\api\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir apps/api --host 127.0.0.1 --port 8000 --reload",
+    "build:web": "npm --prefix apps/web run build",
+    "lint:web": "npm --prefix apps/web run lint",
+    "typecheck:web": "npm --prefix apps/web run typecheck",
+    "test:web": "npm --prefix apps/web run test",
+    "test:api": "apps\\api\\.venv\\Scripts\\python.exe -m pytest apps/api/tests",
+    "test:e2e": "npm --prefix apps/web run test:e2e"
+  }
+}

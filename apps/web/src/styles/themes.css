@@ -1,0 +1,20 @@
+[data-theme="light"],
+[data-surface="light"] {
+  --tm-active-bg: var(--tm-light-bg);
+  --tm-active-surface: var(--tm-light-surface);
+  --tm-active-text: var(--tm-light-text);
+  --tm-active-border: var(--tm-light-border);
+}
+
+[data-high-contrast="true"] {
+  --tm-border: rgba(248, 249, 252, 0.34);
+  --tm-light-border: rgba(36, 24, 45, 0.38);
+}
+
+[data-reduced-motion="true"] *,
+[data-reduced-motion="true"] *::before,
+[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

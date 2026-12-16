@@ -1,0 +1,48 @@
+:root {
+  /* Dark Academy & Stage Primary Palette */
+  --tm-bg: #080a10;
+  --tm-sidebar: #10131d;
+  --tm-surface: #171b27;
+  --tm-elevated: #202536;
+  --tm-primary: #7957ff;
+  --tm-secondary: #b59bff;
+  --tm-cyan: #52d6ff;
+  --tm-mint: #56e6ad;
+  --tm-gold: #f5c879;
+  --tm-amber: #ffaf45;
+  --tm-coral: #ff647c;
+  --tm-text: #f8f9fc;
+  --tm-muted: #a6aabd;
+  --tm-border: rgba(248, 249, 252, 0.09);
+
+  /* Classic Theatre Accents (retained for backward compatibility) */
+  --tm-ink: #100f1c;
+  --tm-plum: #24182d;
+  --tm-violet: #592ce5;
+  --tm-lilac: #eadfff;
+  --tm-guava: #ff867f;
+  --tm-lime: #d5fa73;
+
+  /* Light Mode Tokens */
+  --tm-light-bg: #f6f7fb;
+  --tm-light-surface: #ffffff;
+  --tm-light-primary: #592ce5;
+  --tm-light-secondary: #eadfff;
+  --tm-light-accent: #ff867f;
+  --tm-light-text: #24182d;
+  --tm-light-border: #e5e7ef;
+
+  /* Typography */
+  --font-sans: "Geist", "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Manrope", "Geist", "Segoe UI Variable", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", "Cascadia Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion timings */
+  --dur-page: 280ms;
+  --dur-sidebar: 320ms;
+  --dur-btn: 150ms;
+  --dur-card: 180ms;
+  --dur-modal: 240ms;
+  --dur-chart: 800ms;
+}
